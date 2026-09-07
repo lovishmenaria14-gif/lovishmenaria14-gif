@@ -12,11 +12,9 @@
 - ## 💫 About Me
 - 💻 Passionate **Full Stack Web Developer** focused on building modern and scalable web applications.
 - 🧩 Competitive Programmer who enjoys solving challenging DSA and algorithmic problems.
-- 🎓 Currently pursuing **B.Tech (2nd Year)** while continuously improving development skills.
+- 🎓 Currently pursuing **B.Tech ECE(2nd Year)**.
 - 🌱 Learning **Next.js, TypeScript, System Design, and Backend Development**.
 - 🚀 Exploring **AI, Open Source, and Cloud Technologies**.
-- 🎯 Aspiring to become a **Software Engineer** at a top product-based company.
-- ⚡ Believe in learning by building real-world projects.
 
 
 ## 🧠 My Focus Areas
