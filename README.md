@@ -16,12 +16,6 @@
 - Exploring **AI, Open Source, and Cloud Technologies**.
 
 
-## 🧠 My Focus Areas
-- Web Development
-- Data Structure & Algorithms
-- Competitive Programming
-
-
 ## 📊 GitHub Stats & Trophies
 <p align="center">
   <a href="https://github.com/lovishmenaria14-gif">
